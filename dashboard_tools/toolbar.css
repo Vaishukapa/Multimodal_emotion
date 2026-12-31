@@ -1,0 +1,53 @@
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 0.55rem;
+  color: var(--st-text-color);
+  font-family: var(--st-font);
+}
+.audio {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.38rem;
+  padding: 0.2rem 0.45rem;
+  font-size: 0.875rem;
+}
+button {
+  display: inline-flex;
+  gap: 0.38rem;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--st-border-color, #828b96);
+  border-radius: 0.6rem;
+  background: var(--st-secondary-background-color);
+  color: inherit;
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  padding: 0.5rem 0.8rem;
+  cursor: pointer;
+}
+button:hover:not(:disabled) {
+  border-color: var(--st-primary-color);
+  color: var(--st-primary-color);
+}
+button:focus-visible, input:focus-visible {
+  outline: 2px solid var(--st-primary-color);
+  outline-offset: 2px;
+}
+button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+.record-icon { color: #c92740; }
+.status {
+  flex-basis: 100%;
+  text-align: right;
+  margin: 0;
+  font-size: 0.875rem;
+}
+@media print {
+  .toolbar { display: none; }
+}
