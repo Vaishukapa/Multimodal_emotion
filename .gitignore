@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.py[cod]
+.moodlens-login.json
+.moodlens-login.tmp
+.moodlens-accounts.sqlite3*

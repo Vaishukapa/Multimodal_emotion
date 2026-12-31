@@ -1,0 +1,8 @@
+torch>=2.6,<3
+transformers>=4.57,<5
+peft>=0.18,<0.19
+numpy>=1.26,<3
+opencv-python-headless>=4.10,<5
+streamlit>=1.51,<2
+streamlit-webrtc==0.79.1
+webrtcvad-wheels>=2.0.14,<3
