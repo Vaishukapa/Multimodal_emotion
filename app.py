@@ -417,8 +417,7 @@ def publish_window(capture, result, now, complete):
 
 
 
-def runner = st.fragment(monitor, run_every=1.0) if context.state.playing else monitor
-    runner(context, capture, models, status_slot, preview_slot):
+def monitor(context, capture, models, status_slot, preview_slot):
     if current_account() is None:
         st.rerun(scope="app")
     playing = context.state.playing
@@ -586,7 +585,8 @@ def live():
             preview_slot = st.empty()
         with right, st.container(key="live-results"):
             st.subheader("Results", anchor=False)
-            monitor(context, capture, models, status_slot, preview_slot)
+            runner = st.fragment(monitor, run_every=1.0) if context.state.playing else monitor
+            runner(context, capture, models, status_slot, preview_slot)
 
 
 def capture_controls(source, participant_count, capture):
