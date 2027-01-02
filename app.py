@@ -49,10 +49,7 @@ FACE_CLOSE_SCORE_GAP = 0.10
 APP_TITLE = "Multimodal Emotion and Behaviour Intelligence"
 BRAND = "MoodLens"
 PAGES = ("Home", "Sample Scenarios", "Live Analysis", "Photo Analysis", "Account")
-SPEECH_LANGUAGES = {
-    "en": "English", "te": "Telugu (తెలుగు)", "ta": "Tamil (தமிழ்)",
-    "kn": "Kannada (ಕನ್ನಡ)", "hi": "Hindi (हिन्दी)",
-}
+SPEECH_LANGUAGES = {"en": "English"}
 TOOLBAR = Path(__file__).with_name("dashboard_tools")
 PERSON_COLORS = ("#38BDF8", "#F59E0B", "#A78BFA", "#34D399",
                  "#F472B6", "#FB7185", "#A3E635", "#2DD4BF")
