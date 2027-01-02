@@ -416,8 +416,9 @@ def publish_window(capture, result, now, complete):
             summary["people"].setdefault(person, Counter())[max(scores, key=scores.get)] += 1
 
 
-@st.fragment(run_every=0.5)
-def monitor(context, capture, models, status_slot, preview_slot):
+
+def runner = st.fragment(monitor, run_every=1.0) if context.state.playing else monitor
+    runner(context, capture, models, status_slot, preview_slot):
     if current_account() is None:
         st.rerun(scope="app")
     playing = context.state.playing
