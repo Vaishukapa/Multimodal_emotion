@@ -592,7 +592,7 @@ def capture_controls(source, participant_count, capture):
     return webrtc_streamer(
         key=f"capture-{source}-{participant_count}-{capture['language']}",
         mode=WebRtcMode.SENDRECV,
-        rtc_configuration={"iceServers": []},
+        rtc_configuration={"iceServers": [{"urls": ["stun:stun.l.google.com:19302"]}]},
         media_stream_constraints={
             "video": {"width": {"ideal": 640}, "height": {"ideal": 480}}
             if source != "Microphone only" else False,
